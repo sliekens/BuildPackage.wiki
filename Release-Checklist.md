@@ -8,4 +8,4 @@
 * Run `git push --tags`
 * Attach nupkg to release notes
 * Make release visible
-* Run `nuget publish`
+* Run `nuget push`
